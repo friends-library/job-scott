@@ -1,4 +1,4 @@
-[quote.epigraph, , Luke 14:26]
+[quote.epigraph, , Luke 14:26-27]
 ____
 If anyone comes to Me and does not hate his father and mother, wife and children,
 brothers and sisters, yes, and his own life also, he cannot be My disciple.
@@ -32,7 +32,7 @@ and according to the present or new style,
 on the 18th day of the 10th month 1751 in the township of Providence,
 now North-Providence,
 in the colony (now state) of Rhode Island and Providence Plantations in New-England.
-My parents names were John and Lydia Scott; who were accounted honest people,
+My parents`' names were John and Lydia Scott; who were accounted honest people,
 though my father made but little profession of religion.
 My mother was more zealous, and attended Friends meetings when she conveniently could,
 taking me several times with her, and I think a few times another or two of the children;
@@ -41,8 +41,8 @@ I can well remember the serious impressions and contemplations which,
 at that early period of life, and for some years before my mother`'s decease,
 attended my mind as I sat in meeting with her, and on the way home.
 I even had longing desires to become truly religious,
-and to serve and fear God as Abraham, Isaac and Jacob,
-did and others that I read or heard of.
+and to serve and fear God as Abraham, Isaac and Jacob did,
+and others that I read or heard of.
 My mother endeavored much to restrain us from being in
 the company of rude and vicious children,
 and would sometimes call us together, and labor to have us sit in silence with her,
@@ -247,7 +247,7 @@ unbelief of others can never make void their faith:
 they are taught of God, and great is their peace.
 
 In regard to my own early acquaintance with the Holy Spirit`'s operation,
-though I then knew not what it was.
+though I then knew not what it was,
 I have now no more doubt about it than I have about the existence and omnipresence of God.
 It is sealed upon my heart, with as much clearness and certainty,
 that it is the Spirit of the living God, and that it visits, woos, invites,
@@ -364,7 +364,7 @@ Had I steadily obeyed the truth in my inward parts;
 had I attended singly and faithfully to this divine monitor, my portion had been peace;
 my cup, a cup of consolation.
 I might have rejoiced and sung, whereas I have had to mourn and weep.
-For as I grew to fifteen and upwards, in violation to clear inward convictions,
+For as I grew to fifteen and upwards, in violation of clear inward convictions,
 in opposition to the dictates of the Holy Spirit, I began to run into company,
 learned to dance and play cards, and took great delight therein.
 I was often deeply condemned, and often strove to stifle the witness,
@@ -484,7 +484,7 @@ as Friends meetings remained still often silent;
 and as I still wished the gratification of argumentative, systematic discourses;
 I still pretty diligently attended the Baptist meeting; and,
 in my most religious seasons, I began to think of being baptized in water.
-For the head-work so far outrun the heart-work, during my attendance of these meetings,
+For the head-work so far outran the heart-work, during my attendance of these meetings,
 that I became convinced in speculation,
 that that outward performance was an ordinance of Christ; though I have since seen,
 that it never was ordained by Jesus; but was a forerunning,
