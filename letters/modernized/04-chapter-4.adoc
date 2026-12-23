@@ -4,7 +4,7 @@
 Extract of a Letter to a Friend
 
 [.signed-section-context-open]
-Centre, 10th month 9th, 1789.
+Centre, 10th month 29th, 1789.
 
 This Yearly Meeting is very large, and attended with some solid weight,
 and with a good degree of concord.
@@ -1029,7 +1029,7 @@ His power is over all: and he is on his way, to make the place of his feet glori
 Let us be so inward as to discern the signs of the times;
 and so attentively and devoutly exercised,
 as to join in the life of the ancient living exclamation, "`Arise, O Lord God of Israel,
-into your resting place; you, and the ark of your strength,`" This was, I believe,
+into your resting place; you, and the ark of your strength.`" This was, I believe,
 nearly the language made use of when the cloud was taken up from the tabernacle.
 And when the cloud returned, and rested on the tabernacle, the language was changed; and,
 if now rightly recollected, was as follows: "`Return, O Lord,
@@ -1136,7 +1136,7 @@ your sincerely affectionate son,
 [.signed-section-signature]
 Job Scott
 
-+++[+++The above was written about a week before his wife`'s decease.]
++++[+++The above was written about a week before his wife`'s decease.+++]+++
 
 [.letter-heading]
 To Margaret Haines, Philadelphia
@@ -1215,7 +1215,7 @@ and allow not the waters of Meribah to exceed in bitterness
 my little ability to endure the provings thereof.
 
 Please to mention my true love to dear Samuel Emlen, Samuel Smith, Thomas Scattergood,
-and other of my dear friends, as you see them, and thinks proper;
+and other of my dear friends, as you see them, and think proper;
 not forgetting dear James Thornton.
 Oh! he has been as a father to me, when my soul was in deep waters.
 The Lord bear up and support him through all to the end; indeed the others also;
@@ -1307,7 +1307,7 @@ Alas! all earth and ocean have scarcely anything worth having,
 to give in exchange therefor.
 Disappointment and insufficiency to satisfy the soul, attend all things here!
 In God alone is true joy.
-Indeed, even the joy of his servants in one another is, at bottom,
+Yes, even the joy of his servants in one another is, at bottom,
 but the joy they have in him;
 and the moment any one of these departs from the joy that is in him,
 to a life in joys that are out of him,
